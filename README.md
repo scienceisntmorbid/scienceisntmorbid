@@ -13,5 +13,5 @@
 
 
 
- ⠀ ⠀ ⠀⠀<img src="https://github.com/user-attachments/assets/ab426fc4-4ff2-4b5b-bff6-6ad51f7cc38c" width="350" alt="Logo">
+ ⠀ ⠀ ⠀⠀<img src="https://github.com/user-attachments/assets/ab426fc4-4ff2-4b5b-bff6-6ad51f7cc38c" align="right" width="350" alt="Logo">
 
